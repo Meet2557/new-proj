@@ -1,0 +1,3 @@
+package com.airfranceklm.model;
+import jakarta.persistence.*;import lombok.*;
+@Entity @Table(name="crew_members") @Data @Builder @NoArgsConstructor @AllArgsConstructor public class CrewMember { @Id @GeneratedValue(strategy=GenerationType.UUID) private java.util.UUID id; @Column(name="employee_id") private String employeeId; @ManyToOne @JoinColumn(name="user_id") private User user; @Column(name="first_name") private String firstName; @Column(name="last_name") private String lastName; private String role; @Column(name="license_number") private String licenseNumber; @Column(name="license_expiry") private java.time.LocalDate licenseExpiry; @ManyToOne @JoinColumn(name="base_airport_id") private Airport baseAirport; private String airline; private String status; }

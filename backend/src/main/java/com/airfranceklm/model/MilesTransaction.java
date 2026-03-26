@@ -1,0 +1,3 @@
+package com.airfranceklm.model;
+import jakarta.persistence.*;import lombok.*;
+@Entity @Table(name="miles_transactions") @Data @Builder @NoArgsConstructor @AllArgsConstructor public class MilesTransaction { @Id @GeneratedValue(strategy=GenerationType.UUID) private java.util.UUID id; @ManyToOne @JoinColumn(name="loyalty_account_id") private LoyaltyAccount loyaltyAccount; @ManyToOne @JoinColumn(name="booking_id") private Booking booking; @Column(name="transaction_type") private String transactionType; private Integer miles; private String description; @Column(name="flight_number") private String flightNumber; }

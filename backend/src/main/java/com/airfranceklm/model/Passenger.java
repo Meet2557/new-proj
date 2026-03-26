@@ -1,0 +1,3 @@
+package com.airfranceklm.model;
+import jakarta.persistence.*;import lombok.*;
+@Entity @Table(name="passengers") @Data @Builder @NoArgsConstructor @AllArgsConstructor public class Passenger { @Id @GeneratedValue(strategy=GenerationType.UUID) private java.util.UUID id; @ManyToOne @JoinColumn(name="booking_id") private Booking booking; @Column(name="first_name") private String firstName; @Column(name="last_name") private String lastName; @Column(name="passenger_type") private String passengerType; @Column(name="frequent_flyer_number") private String frequentFlyerNumber; @Column(name="meal_preference") private String mealPreference; }

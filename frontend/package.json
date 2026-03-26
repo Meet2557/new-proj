@@ -1,0 +1,41 @@
+{
+  "name": "airfranceklm-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.18.0",
+    "redux": "^4.2.1",
+    "@reduxjs/toolkit": "^1.9.7",
+    "react-redux": "^8.1.3",
+    "axios": "^1.6.0",
+    "tailwindcss": "^3.3.5",
+    "framer-motion": "^10.16.4",
+    "@headlessui/react": "^1.7.17",
+    "react-hook-form": "^7.47.0",
+    "yup": "^1.3.2",
+    "@hookform/resolvers": "^3.3.2",
+    "react-query": "^3.39.3",
+    "date-fns": "^2.30.0",
+    "react-datepicker": "^4.21.0",
+    "react-select": "^5.7.7",
+    "recharts": "^2.9.0",
+    "react-toastify": "^9.1.3",
+    "sockjs-client": "^1.6.1",
+    "@stomp/stompjs": "^7.0.0",
+    "qrcode": "^1.5.3",
+    "react-pdf": "^7.5.0",
+    "lucide-react": "^0.292.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "@vitejs/plugin-react": "^4.3.1"
+  }
+}
