@@ -1,0 +1,3 @@
+package com.airfranceklm.model;
+import jakarta.persistence.*;import lombok.*;
+@Entity @Table(name="seat_assignments") @Data @Builder @NoArgsConstructor @AllArgsConstructor public class SeatAssignment { @Id @GeneratedValue(strategy=GenerationType.UUID) private java.util.UUID id; @ManyToOne @JoinColumn(name="passenger_id") private Passenger passenger; @ManyToOne @JoinColumn(name="flight_id") private Flight flight; @Column(name="seat_number") private String seatNumber; @Column(name="cabin_class") private String cabinClass; @Column(name="seat_type") private String seatType; @Column(name="is_extra_legroom") private Boolean isExtraLegroom; @Column(name="price_paid") private java.math.BigDecimal pricePaid; }

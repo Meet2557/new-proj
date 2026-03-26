@@ -1,0 +1,4 @@
+package com.airfranceklm.model;
+import jakarta.persistence.*;import lombok.*;import java.time.LocalDate;import java.time.LocalDateTime;import java.util.UUID;
+@Entity @Table(name="aircraft") @Data @Builder @NoArgsConstructor @AllArgsConstructor
+public class Aircraft { @Id @GeneratedValue(strategy=GenerationType.UUID) private UUID id; @Column(name="registration_number") private String registrationNumber; @ManyToOne @JoinColumn(name="aircraft_type_id") private AircraftType aircraftType; private String airline; @Column(name="manufacture_year") private Integer manufactureYear; @Column(name="last_maintenance_date") private LocalDate lastMaintenanceDate; @Column(name="next_maintenance_date") private LocalDate nextMaintenanceDate; private String status; @Column(name="total_flight_hours") private Integer totalFlightHours; @Column(name="created_at") private LocalDateTime createdAt; }

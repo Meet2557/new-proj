@@ -1,0 +1,4 @@
+package com.airfranceklm.model;
+import jakarta.persistence.*;import lombok.*;import java.time.LocalDate;import java.time.LocalDateTime;import java.util.UUID;
+@Entity @Table(name="loyalty_accounts") @Data @Builder @NoArgsConstructor @AllArgsConstructor
+public class LoyaltyAccount { @Id @GeneratedValue(strategy=GenerationType.UUID) private UUID id; @OneToOne @JoinColumn(name="user_id") private User user; @Column(name="membership_number") private String membershipNumber; private String tier; @Column(name="total_miles") private Integer totalMiles; @Column(name="available_miles") private Integer availableMiles; @Column(name="tier_qualifying_miles") private Integer tierQualifyingMiles; @Column(name="tier_expiry_date") private LocalDate tierExpiryDate; @Column(name="updated_at") private LocalDateTime updatedAt; }

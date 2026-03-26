@@ -1,0 +1,3 @@
+package com.airfranceklm.model;
+import jakarta.persistence.*;import lombok.*;
+@Entity @Table(name="cargo_shipments") @Data @Builder @NoArgsConstructor @AllArgsConstructor public class CargoShipment { @Id @GeneratedValue(strategy=GenerationType.UUID) private java.util.UUID id; @Column(name="tracking_number") private String trackingNumber; @ManyToOne @JoinColumn(name="flight_id") private Flight flight; @Column(name="sender_name") private String senderName; @Column(name="recipient_name") private String recipientName; @Column(name="weight_kg") private java.math.BigDecimal weightKg; @Column(name="cargo_type") private String cargoType; private String status; }
